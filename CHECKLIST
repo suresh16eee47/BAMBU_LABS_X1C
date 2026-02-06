@@ -1,0 +1,36 @@
+1) Print Hours
+  500–2,000 hours: Mid-life; check for maintenance history (lubrication, belt tension).
+  3,000 hours: Heavy usage. Expect to replace "consumables" like the extruder gears, belts, or even the ceramic heater soon.
+
+2) The Heatbed (Warpage) 
+  Early X1C units were notorious for warped beds. Bring a metal ruler, place it across the bed (without the plate), and shine a light behind it. If you see light gaps in the center, the bed is warped. This is a painful and expensive fix in India.
+
+3) Lead Screws
+  Check the three Z-axis lead screws for rust (common in humid coastal cities like Mumbai or Chennai). They should be clean and lightly greased with white lithium grease.
+
+4) Carbon Rods
+  The X-axis uses carbon fiber rods. They should be matte and smooth. If they look "shiny" or have deep score marks, the bushings are worn out. Never grease these; they should only be cleaned with 90%+ Isopropyl Alcohol (IPA)
+
+5) Internal Wear
+  Open the AMS and look at the "funnels" where the filament enters. If the plastic is deeply grooved/worn down, the previous owner used a lot of abrasive filaments (Carbon Fiber, Glow-in-the-dark), which wears out the internal feeders.
+
+6) PTFE Tubes
+  Check if the tubes are clear or cloudy/scratched. Cloudy tubes increase friction and cause the dreaded "failed to retract" error.
+
+7) Warranty Transfer
+  In India, official support is often handled by distributors (like Robu or Think3D). Ask for the original invoice. While Bambu Lab warranties are generally non-transferable, having the original Indian invoice makes it much easier to get parts from local distributors.
+
+8) Voltage
+  Ensure it’s an official 220V unit meant for the Indian market and not a 110V import from the US (which would require a heavy-duty transformer).
+
+9) Availability of Consumables
+  Check if the seller is including spare nozzles (hardened steel is standard on X1C) or extra build plates.
+
+10) Run the Self-Test
+It takes about 15-20 minutes. It tests the fans, heaters, and most importantly, the Resonance Calibration (the shaking part).
+
+11) Lidar Test
+  Print a small object and ensure the "First Layer Inspection" doesn't throw an error. If the Lidar is dirty or failing, the printer loses its "AI" edge.
+
+12) Check the "Poop"
+  Watch the printer purge filament. It should be a clean, snappy movement. If it struggles, the filament cutter or the chute might be obstructed.
